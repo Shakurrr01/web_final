@@ -88,7 +88,7 @@ if (!isset($_SESSION['user'])) {
         </div>
         <div class="carousel">
             <button class="carousel-btn left" onclick="prevSlide()">&#8592;</button>
-            <img id="carouselImg" src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=600&q=80" alt="AssetPro Carousel">
+            <img id="carouselImg" src="https://as2.ftcdn.net/v2/jpg/09/16/22/27/1000_F_916222773_AhTMkNoPIiBkFnUxLrbPMrxzSeldm1hV.jpg" alt="AssetPro Carousel">
             <button class="carousel-btn right" onclick="nextSlide()">&#8594;</button>
         </div>
         <div style="color:#888; font-size:1.05rem; text-align:center;">Welcome to AssetPro! Your trusted partner in asset management.</div>
@@ -105,8 +105,9 @@ if (!isset($_SESSION['user'])) {
     <script>
         // Simple JS carousel
         const images = [
-            'https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=600&q=80',
-            'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80'
+            'https://as2.ftcdn.net/v2/jpg/09/16/22/27/1000_F_916222773_AhTMkNoPIiBkFnUxLrbPMrxzSeldm1hV.jpg',
+            'https://as2.ftcdn.net/v2/jpg/14/96/47/63/1000_F_1496476346_Kip46hc5IwWBXXrC1Pub6r25bYOgjAFH.jpg',
+            'https://as1.ftcdn.net/v2/jpg/09/76/00/02/1000_F_976000207_J6hXMwJgSV6ltLHQ0IAzYD5E70KVYGim.jpg'
         ];
         let current = 0;
         function showSlide(idx) {
